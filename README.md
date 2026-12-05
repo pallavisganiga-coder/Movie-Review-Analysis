@@ -2,7 +2,9 @@
 
 A machine learning project that predicts whether a movie review is **positive** or **negative** using Natural Language Processing (NLP).
 
-**Live app:** Coming soon | **Dataset:** [IMDB Movie Reviews Dataset (Kaggle)](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews)
+**Live app:** Coming soon 
+
+**Dataset:** [IMDB Movie Reviews Dataset (Kaggle)](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews)
 
 ## Problem
 
@@ -46,9 +48,9 @@ This project classifies movie reviews as positive or negative using machine lear
 
 **Best model:** Logistic Regression, because it achieved the highest F1-score and accuracy among the three tested models.
 
-![Model performance comparison](images/04_model_scores.png)
+![Model performance comparison](images/bargraph.png)
 
-![Confusion matrix](images/05_confusion_matrix.png)
+![Confusion matrix](images/heatmap.png)
 
 ## My findings
 
@@ -59,10 +61,8 @@ This project classifies movie reviews as positive or negative using machine lear
 - Example predictions correctly classified the sample positive and negative reviews used in the notebook.
 
 ## App
-
+[App screenshot](images/app_screenshot.png)
 A web application can be added to allow users to enter a movie review and receive a positive or negative sentiment prediction.
-
-**App status:** Coming soon.
 
 ## How to run
 
@@ -96,4 +96,4 @@ jupyter notebook
 
 Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, TF-IDF, Jupyter Notebook, GitHub
 
-*Built by Pallavi.S.Ganiga, BCA, Dr. B. B. Hegde First Grade College, Kundapura, during the AI/ML Project Training at MSDC, School of IT Skills, 2026.*
+*Built by Pallavi.S.Ganiga, III BCA, Dr. B. B. Hegde First Grade College, Kundapura, during the AI/ML Project Training at MSDC, School of IT Skills, 2026.*
