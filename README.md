@@ -28,11 +28,11 @@ This project classifies movie reviews as positive or negative using machine lear
 
 ## Charts
 
-![Sentiment distribution](images/01_sentiment_count.png)
+![Sentiment distribution](images/countplot.png)
 
-![Review length distribution](images/02_review_length.png)
+![Review length distribution](images/histogram.png)
 
-![Positive and negative review comparison](images/03_review_comparison.png)
+![Positive and negative review comparison](images/boxplot.png)
 
 ## Results
 
