@@ -8,7 +8,7 @@ A machine learning project that predicts whether a movie review is **positive** 
 
 ## Problem
 
-Movie reviews help people understand others' opinions about films. Manually reading thousands of reviews takes time.
+Movie reviews help people understand others opinions about films. Manually reading thousands of reviews takes time.
 
 This project classifies movie reviews as positive or negative using machine learning.
 
