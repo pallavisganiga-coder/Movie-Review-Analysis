@@ -61,7 +61,7 @@ This project classifies movie reviews as positive or negative using machine lear
 - Example predictions correctly classified the sample positive and negative reviews used in the notebook.
 
 ## App
-[App screenshot](images/app_screenshot.png)
+![App screenshot](images/app_screenshot.png)
 A web application can be added to allow users to enter a movie review and receive a positive or negative sentiment prediction.
 
 ## How to run
